@@ -1,0 +1,403 @@
+{
+ "briefs": [
+  {
+   "headline": "Italy v Czechia in Davis Cup semi, Bologna.",
+   "n": 8,
+   "source": "livetennis",
+   "status": "TODAY 16:00 CET",
+   "tag": "DAVIS CUP"
+  },
+  {
+   "headline": "NZ final count due; coalition holds 67 of 131.",
+   "n": 9,
+   "source": "Newstalk ZB",
+   "status": "DUE 14:00 NZDT",
+   "tag": "NZ VOTES"
+  },
+  {
+   "headline": "Pakistan, Saudi Arabia, Turkiye meet in Islamabad.",
+   "n": 10,
+   "source": "Reuters",
+   "status": "REPORTED",
+   "tag": "DEFENCE PACT"
+  },
+  {
+   "headline": "Second Test: India v New Zealand, Christchurch.",
+   "n": 11,
+   "source": "Newstalk ZB",
+   "status": "TODAY 11:00 NZDT",
+   "tag": "THE TEST"
+  },
+  {
+   "headline": "Half of NZ sale prices no cheaper than usual.",
+   "n": 12,
+   "source": "Consumer NZ",
+   "status": "REPORTED",
+   "tag": "BLACK FRIDAY NZ"
+  },
+  {
+   "headline": "Vietnam races for US trade deal; tariffs to 35%.",
+   "n": 13,
+   "source": "Global Pulse",
+   "status": "REPORTED",
+   "tag": "TRADE DESK"
+  },
+  {
+   "headline": "Singapore, CMA CGM trial cleaner ship fuel.",
+   "n": 14,
+   "source": "Global Pulse",
+   "status": "REPORTED",
+   "tag": "SHIPPING DESK"
+  },
+  {
+   "headline": "Tamil Nadu gives men 15 days paternity leave.",
+   "n": 15,
+   "source": "rajkaran.in",
+   "status": "REPORTED",
+   "tag": "INDIA DESK"
+  },
+  {
+   "headline": "Japan school absences hit record 359,000.",
+   "n": 16,
+   "source": "sumi.news",
+   "status": "REPORTED",
+   "tag": "JAPAN DESK"
+  },
+  {
+   "headline": "China closes golf courses in new crackdown.",
+   "n": 17,
+   "source": "sumi.news",
+   "status": "REPORTED",
+   "tag": "CHINA DESK"
+  },
+  {
+   "headline": "High lead, arsenic in Thai river shellfish.",
+   "n": 18,
+   "source": "sumi.news",
+   "status": "REPORTED",
+   "tag": "THAILAND DESK"
+  },
+  {
+   "headline": "US Army detonates lead explosives stock in Iowa.",
+   "n": 19,
+   "source": "thedailyjagran",
+   "status": "REPORTED",
+   "tag": "US ARMY"
+  },
+  {
+   "headline": "Steelers host Broncos; Rudolph starts at QB.",
+   "n": 20,
+   "source": "USA Today",
+   "status": "TONIGHT 15:00 ET",
+   "tag": "THE GRIDIRON"
+  },
+  {
+   "headline": "Australian PGA day 2; Kibori tied 2nd.",
+   "n": 21,
+   "source": "Newstalk ZB",
+   "status": "TODAY",
+   "tag": "THE LINKS"
+  }
+ ],
+ "date": "Friday, 27 November 2026",
+ "datecheck_leftout": [
+  "Bangkok refinery fire — 9 hurt, 3 critical (26 Nov)",
+  "Zelenskyy: Russia readies new mass strike on power grid (26 Nov)",
+  "KWS officers guilty in Nakuru fisherman case (26 Nov)",
+  "Rodgers released by Steelers (25 Nov)",
+  "Rams 26–13 Packers, Thanksgiving Eve (25 Nov)",
+  "BBC appeals Trump $10bn libel suit (filed 17 Nov)"
+ ],
+ "datecheck_notyet": [
+  "NZ election final count (due 14:00 NZDT)",
+  "Davis Cup semi: Italy v Czechia (16:00 CET)",
+  "Steelers v Broncos (15:00 ET)",
+  "Friday market closes (US early close 13:00 ET)",
+  "Test day 1: India v NZ, Christchurch",
+  "Australian PGA day 2, Sydney"
+ ],
+ "dateline": "Friday, 27 November 2026",
+ "footer": "Sources named per story · All events Friday 27 November 2026 (in any time zone) · No verified Africa or Latin America story by press time · REPORTED = confirmed by named outlets  ·  CLAIM = one side's claim, not verified",
+ "heroes": [
+  {
+   "art": "europe",
+   "banner": "NO DEAL  ·  €45bn  ·  €1.58tn",
+   "deck": "Leaders close the Brussels summit without agreeing the €1.58tn budget or the €45bn Ukraine loan (PROPOSAL). Next try: 17–18 Dec.",
+   "headline": "EU SUMMIT ENDS WITH NO DEAL",
+   "n": 1,
+   "section": "EU SUMMIT",
+   "source": "Cyprus Inform · Bloomberg",
+   "status": "REPORTED",
+   "tag": "EUROPE DESK"
+  },
+  {
+   "art": "storm",
+   "banner": "56 MPH  ·  500,000+ DARK",
+   "deck": "56-mph gusts at LaGuardia; 500,000+ without power; hundreds of flights cancelled. Balloons re-inflated Fri; parade Sat 08:30 ET.",
+   "headline": "STORM STOPS THANKSGIVING",
+   "n": 2,
+   "section": "THANKSGIVING STORM",
+   "source": "Global Pulse · CNN",
+   "status": "REPORTED",
+   "tag": "WEATHER DESK"
+  },
+  {
+   "art": "batumi",
+   "banner": "HALTED ~30 MIN  ·  2–1",
+   "deck": "Police pepper-spray fans; play stopped about 30 min (UEFA). Besiktas win 2–1 over Hapoel after the restart.",
+   "headline": "MATCH HALTED IN BATUMI",
+   "n": 3,
+   "section": "BATUMI",
+   "source": "Reuters · theScore",
+   "status": "REPORTED",
+   "tag": "THE PITCH"
+  }
+ ],
+ "kicker": "THE WORLD  •  21 DATED STORIES  •  6 REGIONS  •  ALL FROM THIS ONE DAY",
+ "legend": "HOW SURE:  REPORTED = confirmed  ·  CLAIM = one side's claim  ·  TODAY / DUE / TONIGHT = scheduled for 27 Nov, result not yet in",
+ "map_pins": [
+  {
+   "city": "Brussels",
+   "n": 1,
+   "x": 0.485,
+   "y": 0.3,
+   "side": "r",
+   "dy": -13
+  },
+  {
+   "city": "Batumi",
+   "n": 3,
+   "x": 0.585,
+   "y": 0.38,
+   "side": "r",
+   "dy": 9
+  },
+  {
+   "city": "Geneva",
+   "n": 5,
+   "x": 0.47,
+   "y": 0.38,
+   "side": "l",
+   "dy": -13
+  },
+  {
+   "city": "New York",
+   "n": 2,
+   "x": 0.235,
+   "y": 0.38,
+   "side": "r",
+   "dy": -13
+  },
+  {
+   "city": "Detroit",
+   "n": 4,
+   "x": 0.2,
+   "y": 0.36,
+   "side": "l",
+   "dy": 11
+  },
+  {
+   "city": "Pittsburgh",
+   "n": 20,
+   "x": 0.25,
+   "y": 0.44,
+   "side": "r",
+   "dy": 11
+  },
+  {
+   "city": "Islamabad",
+   "n": 10,
+   "x": 0.665,
+   "y": 0.48,
+   "side": "r",
+   "dy": -18
+  },
+  {
+   "city": "Christchurch",
+   "n": 11,
+   "x": 0.93,
+   "y": 0.82,
+   "side": "l",
+   "dy": 6
+  },
+  {
+   "city": "Wellington",
+   "n": 9,
+   "x": 0.935,
+   "y": 0.74,
+   "side": "l",
+   "dy": -26
+  },
+  {
+   "city": "Sydney",
+   "n": 21,
+   "x": 0.885,
+   "y": 0.72,
+   "side": "l",
+   "dy": 4
+  },
+  {
+   "city": "Singapore",
+   "n": 14,
+   "x": 0.775,
+   "y": 0.6,
+   "side": "r",
+   "dy": 2
+  },
+  {
+   "city": "Hanoi",
+   "n": 13,
+   "x": 0.76,
+   "y": 0.5,
+   "side": "l",
+   "dy": 14
+  },
+  {
+   "city": "Tokyo",
+   "n": 16,
+   "x": 0.855,
+   "y": 0.38,
+   "side": "r",
+   "dy": -11
+  },
+  {
+   "city": "Chennai",
+   "n": 15,
+   "x": 0.7,
+   "y": 0.55,
+   "side": "l",
+   "dy": 11
+  }
+ ],
+ "masthead": "THE WORLD",
+ "minis": [
+  {
+   "art": "football",
+   "deck": "Chicago win the Thanksgiving game in Detroit.",
+   "headline": "BEARS 39, LIONS 35",
+   "n": 4,
+   "section": "NFL",
+   "source": "Sportradar",
+   "status": "REPORTED",
+   "tag": "THE GRIDIRON"
+  },
+  {
+   "art": "chess",
+   "deck": "Game 3 drawn in 60 moves; 1.5–1.5. Friday is a rest day; Game 4 Sat.",
+   "headline": "GUKESH–SINDAROV DRAW AGAIN",
+   "n": 5,
+   "section": "WORLD CHESS",
+   "source": "Chess.com · The Hindu",
+   "status": "REPORTED",
+   "tag": "THE BOARD"
+  },
+  {
+   "art": "market",
+   "deck": "US markets back 09:30 ET, early close 13:00 ET; S&P futures up ~0.7%.",
+   "headline": "BLACK FRIDAY: MARKETS REOPEN",
+   "n": 6,
+   "section": "BLACK FRIDAY",
+   "source": "MarketWatch · Barron's",
+   "status": "REPORTED",
+   "tag": "MARKETS DESK"
+  },
+  {
+   "art": "balloon",
+   "deck": "100 balloons re-inflated Fri afternoon, no public show. Parade Sat 08:30 ET — first weather delay in 100 years.",
+   "headline": "BALLOONS BACK UP FRIDAY",
+   "n": 7,
+   "section": "MACY'S 100TH",
+   "source": "CNN · Macy's",
+   "status": "REPORTED",
+   "tag": "THE PARADE"
+  }
+ ],
+ "numbers": [
+  {
+   "l": "Ukraine loan — PROPOSAL, not agreed",
+   "v": "€45bn"
+  },
+  {
+   "l": "EU budget compromise (2025 prices)",
+   "v": "€1.58tn"
+  },
+  {
+   "l": "Gusts at LaGuardia airport",
+   "v": "56 mph"
+  },
+  {
+   "l": "Homes and firms without power",
+   "v": "500,000+"
+  },
+  {
+   "l": "Bears beat Lions, Thanksgiving",
+   "v": "39–35"
+  },
+  {
+   "l": "Gukesh–Sindarov after Game 3",
+   "v": "1.5–1.5"
+  }
+ ],
+ "regions": [
+  {
+   "n": 4,
+   "name": "EUROPE"
+  },
+  {
+   "n": 6,
+   "name": "N. AMERICA"
+  },
+  {
+   "n": 3,
+   "name": "ASIA SE"
+  },
+  {
+   "n": 2,
+   "name": "ASIA S"
+  },
+  {
+   "n": 2,
+   "name": "ASIA E"
+  },
+  {
+   "n": 4,
+   "name": "OCEANIA"
+  },
+  {
+   "n": 0,
+   "name": "AFRICA"
+  },
+  {
+   "n": 0,
+   "name": "LATIN AM."
+  }
+ ],
+ "slug": "news-image-20261127",
+ "ticker": "EU: NO DEAL IN BRUSSELS  |  STORM: 56-MPH GUSTS, 500,000+ DARK  |  BATUMI 2–1, HALTED ~30 MIN  |  BEARS 39–35 LIONS  |  CHESS 1.5–1.5  |  BALLOONS BACK UP FRI, PARADE SAT",
+ "timeline": [
+  {
+   "t": "11:00 NZDT",
+   "x": "Test begins"
+  },
+  {
+   "t": "14:00 NZDT",
+   "x": "NZ count due"
+  },
+  {
+   "t": "16:00 CET",
+   "x": "Davis Cup semi"
+  },
+  {
+   "t": "09:30 ET",
+   "x": "US markets open"
+  },
+  {
+   "t": "13:00 ET",
+   "x": "US markets close"
+  },
+  {
+   "t": "15:00 ET",
+   "x": "Steelers v Broncos"
+  }
+ ]
+}
